@@ -13,7 +13,7 @@ Global workspace rules (priorities, user profile, git policy, testing standards)
 - **Frontend:** [URL] ([framework, e.g. Next.js 15 PWA] → [hosting, e.g. Vercel])
 - **Backend API:** [URL] ([framework, e.g. FastAPI] → [hosting, e.g. Render]) — _remove if no separate backend_
 - **DB / Auth:** Supabase (Postgres + RLS) — project ref `[ref-id]`
-- **Repo:** github.com/Segey-P/[repo-name]
+- **Repo:** github.com/[Segey-P (personal) or adanac-alpine (company)]/[repo-name]
 
 ---
 
@@ -21,10 +21,10 @@ Global workspace rules (priorities, user profile, git policy, testing standards)
 
 | File | Read When |
 |------|-----------|
-| `specs/index.md` | Starting any task — find the right spec fast |
-| `specs/context-project-overview.md` | Starting any task — phase, constraints, personas |
+| `specs/index.md` — _create at setup, then delete this note_ | Starting any task — find the right spec fast |
+| `specs/context-project-overview.md` — _create at setup, then delete this note_ | Starting any task — phase, constraints, personas |
 | `specs/context-docs-standard.md` | Creating or updating any spec or doc |
-| `specs/ref-decisions.md` | Before proposing any tech or architecture change |
+| `specs/ref-decisions.md` — _create at setup, then delete this note_ | Before proposing any tech or architecture change |
 | `[SCHEMA.md or specs/spec-data-model.md]` | Any data layer or schema work |
 | `docs/project-management/PR_CHECKLIST.md` | Before opening a PR |
 
@@ -64,7 +64,7 @@ _Replace these placeholders with project-specific constraints. Examples below:_
 
 ## Testing rules
 
-- Run tests before every commit — see `project-rules.md` for the exact command.
-- Fix tests, never production code, to make tests pass. If a test fails because mock data is wrong,
-  fix the mock — never alter handlers or configs just to satisfy a test.
+- Run tests before every commit: `[test command]`.
+- When a test fails, work out which side is wrong. If the code has a bug, fix the code. If the test
+  or its mock data is wrong, fix that — never alter handlers or configs just to satisfy a test.
 - Naming: `test_[component]_[condition]_[outcome]`
