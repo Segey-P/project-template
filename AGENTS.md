@@ -44,7 +44,7 @@ Global workspace rules (priorities, user profile, git policy, testing standards)
    - **Next steps** — numbered list of what the user must do (env vars, Supabase SQL, deploy checks)
 5. **Update specs in the same PR.** Any change to a feature must update the relevant spec's
    Implementation Status table and `docs/planning/traceability-index.md`.
-6. **Archive, never delete.** Superseded docs go to `_archive/` with a `> Archived (Date)` banner.
+6. **Archive, never delete.** Superseded docs go to `_Archive/` with a `> Archived (Date)` banner.
 7. **This file is locked.** Do not modify without explicit approval. Add detail to `specs/` instead.
 
 ---

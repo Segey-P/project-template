@@ -232,7 +232,7 @@ Every **sub-module `spec-`** file includes:
 Indicators: ✅ Done · 🔄 Partial · 🔜 In Progress · 📅 Planned · ❌ Deprecated
 
 **9.3 Roadmap protocol:** `plan-` files show **future/remaining work only** — no
-completed-sprint detail. Archive completed phase detail to `_archive/`.
+completed-sprint detail. Archive completed phase detail to `_Archive/`.
 
 ---
 
@@ -272,13 +272,13 @@ Any PR that adds or changes a feature MUST, in the same PR:
 1. Update the relevant `spec-` file's **Status** + Implementation Status section
 2. Update `docs/planning/traceability-index.md` (spec ↔ test mapping)
 3. Update schema docs if any table/column/RLS policy changed
-4. Archive, don't delete, any doc the change supersedes (→ `_archive/` with banner)
+4. Archive, don't delete, any doc the change supersedes (→ `_Archive/` with banner)
 
 ---
 
 ## 12. Archive Protocol
 
-- Superseded docs go to `specs/_archive/` (or `docs/_archive/` for planning docs)
+- Superseded docs go to `specs/_Archive/` (or `docs/_Archive/` for planning docs)
 - Prepend: `> Archived (Mon YYYY) — superseded by <path>.`
 - Archived files use `notes-` prefix where practical
 - Cross-references in live docs point to archive when content migrated
